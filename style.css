@@ -1,0 +1,43 @@
+/* Where Quiet Grows web pages: pastel spa look, readable on phones. */
+:root {
+  --ink: #5B4B6B;
+  --ink-soft: #7A6B8C;
+  --pink: #F28FB0;
+  --lavender: #B38FD9;
+  --card: rgba(255, 255, 255, 0.85);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: ui-rounded, -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", sans-serif;
+  color: var(--ink);
+  line-height: 1.55;
+  background: linear-gradient(180deg, #FFE8EE 0%, #E6F7F1 100%) fixed;
+}
+main { max-width: 680px; margin: 0 auto; padding: 40px 20px 60px; }
+header { text-align: center; margin-bottom: 28px; }
+.app { margin: 0; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); font-size: 0.85rem; }
+h1 {
+  margin: 4px 0 6px;
+  font-size: 2.4rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, var(--pink), var(--lavender));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.updated { margin: 0; color: var(--ink-soft); }
+.card {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 5px 14px rgba(91, 75, 107, 0.08);
+}
+.highlight { border: 2px solid #FFC7D6; }
+h2 { margin: 0 0 6px; font-size: 1.2rem; font-weight: 800; }
+h3 { margin: 14px 0 2px; font-size: 1rem; font-weight: 800; }
+p { margin: 0 0 6px; }
+a { color: #B0457A; font-weight: 700; }
+footer { text-align: center; margin-top: 28px; color: var(--ink-soft); }
